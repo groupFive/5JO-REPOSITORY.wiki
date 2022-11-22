@@ -1,5 +1,5 @@
 ### OSS보고서
-__* [OSS보고서](https://github.com/groupFive/5JO-REPOSITORY/wiki/OSS-Report)__
+* [OSS보고서](https://github.com/groupFive/5JO-REPOSITORY/wiki/OSS-Report)
 
 ### 교재정리 
 * [교재 5장 정리](https://github.com/groupFive/5JO-REPOSITORY/wiki/Chap-5)
