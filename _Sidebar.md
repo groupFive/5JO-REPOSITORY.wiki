@@ -1,7 +1,7 @@
 ### 5조 
 * [5조 WIKI](https://github.com/groupFive/5JO-REPOSITORY/wiki)
 
-### OSS보고서
+### 오픈소스소프트웨어 개요와 이해
 * [OSS보고서](https://github.com/groupFive/5JO-REPOSITORY/wiki/OSS-Report)
 
 ### 교재정리 
